@@ -1,0 +1,1 @@
+export{n as OPFSBackend,r as opfsBackend}from"./compiler-GoJAuCf2.js";
