@@ -1,0 +1,69 @@
+\documentclass[aspectratio=169]{beamer}
+\usecolortheme{rose}
+\usepackage{booktabs}
+
+\definecolor{accent}{RGB}{35,85,150}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{alerted text}{fg=orange!90!black}
+\setbeamerfont{frametitle}{series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{blocks}[rounded]
+
+\title{Title of the Talk}
+\subtitle{What it is about}
+\author{Your Name}
+\institute{Your Institution}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Outline}
+  \tableofcontents
+\end{frame}
+
+\section{Motivation}
+
+\begin{frame}{One idea per slide}
+  \begin{itemize}
+    \item<1-> State the problem.
+    \item<2-> Say why it is \alert{hard}.
+    \item<3-> Show what is new.
+  \end{itemize}
+\end{frame}
+
+\section{Result}
+
+\begin{frame}{A theorem}
+  \begin{theorem}
+    For every $n \ge 1$ we have $\displaystyle\sum_{k=1}^{n} k = \frac{n(n+1)}{2}$.
+  \end{theorem}
+  \begin{proof}
+    Add the sum to itself written backwards.
+  \end{proof}
+\end{frame}
+
+\begin{frame}{Two columns}
+  \begin{columns}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Before}
+        Long and complicated.
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{exampleblock}{After}
+        Short and clear.
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}
+  \centering\Huge\usebeamercolor[fg]{structure} Questions?
+\end{frame}
+
+\end{document}

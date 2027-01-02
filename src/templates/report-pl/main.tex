@@ -1,0 +1,44 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+
+\newtheorem{tw}{Twierdzenie}
+\newtheorem{definicja}{Definicja}
+
+\title{Zażółć gęślą jaźń}
+\author{Imię i Nazwisko}
+
+\begin{document}
+\maketitle
+\tableofcontents
+
+\section{Ciągi}
+\begin{definicja}
+Ciąg $(a_n)$ jest \emph{podaddytywny}, gdy $a_{m+n} \le a_m + a_n$.
+\end{definicja}
+
+\begin{tw}[lemat Fekete]
+Dla ciągu podaddytywnego istnieje granica
+\[
+  \lim_{n\to\infty} \frac{a_n}{n} = \inf_{n \ge 1} \frac{a_n}{n}.
+\]
+\end{tw}
+
+\begin{proof}
+Ustalmy $m$ i zapiszmy $n = qm + r$, gdzie $0 \le r < m$. Wtedy
+\begin{align*}
+  a_n &\le q\,a_m + a_r, \\
+  \frac{a_n}{n} &\le \frac{q\,a_m}{n} + \frac{a_r}{n},
+\end{align*}
+więc $\limsup a_n/n \le a_m/m$ dla każdego $m$.
+\end{proof}
+
+\section{Listy}
+\begin{itemize}
+  \item cudzysłowy: ,,tak'' --- i myślniki 1--5;
+  \item macierz: $\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,44 @@
+\documentclass[12pt,a4paper,oneside]{report}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx,booktabs,setspace}
+\usepackage[numbers]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{definition}[theorem]{Definition}
+\onehalfspacing
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+  \centering
+  {\Large Name of the University\par}
+  \vspace{4cm}
+  {\huge\bfseries Title of the Thesis\par}
+  \vspace{2cm}
+  {\Large Your Name\par}
+  \vfill
+  {\large Supervisor: Name of the Supervisor\par}
+  \vspace{1cm}
+  {\large \today\par}
+\end{titlepage}
+
+\pagenumbering{roman}
+\begin{abstract}
+  One paragraph about the question, the method and the answer.
+\end{abstract}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\hypersetup{pageanchor=true}
+
+\input{chapters/introduction}
+\input{chapters/results}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

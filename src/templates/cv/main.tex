@@ -1,0 +1,42 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2cm]{geometry}
+\usepackage{enumitem,titlesec,xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{35,85,150}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\titlerule]
+\titlespacing{\section}{0pt}{14pt}{6pt}
+\setlist[itemize]{leftmargin=1.2em,nosep}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+% \entry{when}{what}{where}{details}
+\newcommand{\entry}[4]{%
+  \textbf{#2}\hfill\textcolor{black!60}{#1}\\
+  \textit{#3}\par\smallskip #4\par\medskip}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries Your Name}\\[6pt]
+  Your City \quad|\quad \href{mailto:name@example.com}{name@example.com} \quad|\quad \url{https://example.com}
+\end{center}
+
+\section{Experience}
+\entry{2024 -- now}{Position}{Company, City}{%
+  \begin{itemize}
+    \item What you did and what came of it.
+    \item A result that can be measured.
+  \end{itemize}}
+
+\section{Education}
+\entry{2020 -- 2024}{Degree, Subject}{University, City}{Topic of the thesis.}
+
+\section{Skills}
+\begin{tabular}{@{}ll}
+  \textbf{Languages} & English, Polish \\
+  \textbf{Programming} & Python, Rust
+\end{tabular}
+
+\end{document}

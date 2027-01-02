@@ -10,3 +10,11 @@ import './style.css';
 import './paper.css';
 
 createRoot(document.getElementById('root')).render(<StrictMode><App /></StrictMode>);
+
+if (import.meta.env.PROD) {
+  navigator.serviceWorker?.register('./sw.js').then(
+    // Files that arrived before the worker did are asked for once more, now into its cache.
+    () => navigator.serviceWorker.ready.then(() => { if (!navigator.serviceWorker.controller) performance.getEntriesByType('resource').filter((r) => r.name.startsWith(location.origin) && !r.name.includes('/tex/')).forEach((r) => fetch(r.name).catch(() => {})); }),
+    () => {},
+  );
+}
